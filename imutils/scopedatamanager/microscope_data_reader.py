@@ -1,6 +1,6 @@
 # Tools to read data from the microscopes
 from loguru import logger
-from imutils import FilterLogger
+from imutils.loghelper import FilterLogger
 from pathlib import Path
 import dask.array
 import numpy as np

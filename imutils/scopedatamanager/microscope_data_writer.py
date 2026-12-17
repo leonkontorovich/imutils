@@ -1,5 +1,5 @@
 from loguru import logger
-from imutils import FilterLogger
+from imutils.loghelper import FilterLogger
 from pathlib import Path
 from datetime import datetime
 import numpy as np
